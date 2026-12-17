@@ -1,0 +1,135 @@
+{
+  "username": "asifmohamed491-code",
+  "leetcode": "RFj2QGlLbm",
+  "headerName": "ASIF",
+  "fullName": "Mohamed Asif",
+  "role": "Full Stack Developer",
+  "tagline": "Student, MERN stack and web development",
+  "location": "",
+  "about": [
+    {
+      "message": "student and MERN stack developer",
+      "date": "now"
+    },
+    {
+      "message": "building a hostel management system",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "built OAuth 2.0 sign-in with MERN and Next.js",
+      "date": "Jul 2026"
+    },
+    {
+      "message": "always learning, always growing",
+      "date": "every day"
+    },
+    {
+      "message": "joined GitHub and pushed the first repo",
+      "date": "2025"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "frontend",
+      "title": "Languages and frontend",
+      "perRow": 6,
+      "tools": [
+        ["javascript", "JavaScript"],
+        ["typescript", "TypeScript"],
+        ["python", "Python"],
+        ["html5", "HTML5"],
+        ["css", "CSS3"],
+        ["react", "React"],
+        ["nextdotjs", "Next.js"],
+        ["tailwindcss", "Tailwind CSS"],
+        ["redux", "Redux"],
+        ["framer", "Framer Motion"],
+        ["axios", "Axios"],
+        ["responsive", "Responsive"]
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend and databases",
+      "perRow": 9,
+      "tools": [
+        ["nodedotjs", "Node.js"],
+        ["express", "Express"],
+        ["mongodb", "MongoDB"],
+        ["mongoose", "Mongoose"],
+        ["firebase", "Firebase"],
+        ["restapi", "REST API"],
+        ["jsonwebtokens", "JWT"],
+        ["cloudinary", "Cloudinary"],
+        ["multer", "Multer"]
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Tools and platforms",
+      "perRow": 8,
+      "tools": [
+        ["git", "Git"],
+        ["github", "GitHub"],
+        ["vscode", "VS Code"],
+        ["thunderclient", "Thunder Client"],
+        ["postman", "Postman"],
+        ["vercel", "Vercel"],
+        ["netlify", "Netlify"],
+        ["figma", "Figma"]
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "icon": "gmail",
+      "label": "asifmohamed491@gmail.com",
+      "url": "mailto:asifmohamed491@gmail.com"
+    },
+    {
+      "icon": "linkedin",
+      "label": "mohamedasif07",
+      "url": "https://www.linkedin.com/in/mohamedasif07/"
+    },
+    {
+      "icon": "instagram",
+      "label": "@mohd_asif__a",
+      "url": "https://www.instagram.com/mohd_asif__a/"
+    },
+    {
+      "icon": "x",
+      "label": "@mohd_asif__a",
+      "url": "https://x.com/mohd_asif__a"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "accent": "#C51016",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "accent": "#FF5A5E",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}

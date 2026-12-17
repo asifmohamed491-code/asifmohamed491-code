@@ -1,0 +1,41 @@
+{
+  "solved": 20,
+  "levels": [
+    [
+      "Easy",
+      10
+    ],
+    [
+      "Medium",
+      10
+    ],
+    [
+      "Hard",
+      0
+    ]
+  ],
+  "activeDays": 19,
+  "language": "JavaScript",
+  "topics": [
+    [
+      "Array",
+      13
+    ],
+    [
+      "String",
+      8
+    ],
+    [
+      "Hash Table",
+      6
+    ],
+    [
+      "Two Pointers",
+      6
+    ],
+    [
+      "Sorting",
+      3
+    ]
+  ]
+}
